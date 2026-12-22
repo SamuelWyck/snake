@@ -96,3 +96,4 @@ class Portal(LevelTile):
     def reset(self):
         self.teleported_object = None
         self.hit_teleported_object = False
+        self.object_to_teleport = None
