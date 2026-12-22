@@ -72,3 +72,8 @@ class LaserSwitch(Transmitter):
 
     def collide(self, rect):
         return self.rect.colliderect(rect)
+
+
+    def reset(self):
+        self.is_on = False
+        self.opened = False
