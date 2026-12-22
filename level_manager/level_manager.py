@@ -80,6 +80,9 @@ class LevelManager:
         for tile in self.dynamic_tiles:
             if hasattr(tile, "reset"):
                 tile.reset()
+        for tile in self.static_tiles:
+            if hasattr(tile, "reset"):
+                tile.reset()
         for interactable in self.small_interactables:
             if not TileConfig.is_pickup(interactable):
                 continue
